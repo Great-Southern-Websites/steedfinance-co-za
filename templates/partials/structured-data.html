@@ -1,35 +1,30 @@
 {@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
-<!-- Structured data for search engines (schema.org). BUILDER: fill every field
-     from the business's own details; delete keys you have no real value for.
-     Keep it accurate when contact details, hours or locations change. -->
 <script type="application/ld+json">
 {|{
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": "FinancialService",
   "@id": "|}{=site.url.absolute}{|#business",
   "name": "Steed Growth Finance",
+  "legalName": "Steed (Pty) Ltd",
   "url": "|}{=site.url.absolute}{|",
-  "logo": "|}{=site.url('images/logo.png').absolute}{|",
-  "image": "|}{=site.url('images/logo.png').absolute}{|",
-  "description": "BUILDER: one sentence, the same as the home page description.",
-  "telephone": "+61 3 0000 0000",
-  "email": "hello@example.com",
+  "logo": "|}{=site.url('images/logo.svg').absolute}{|",
+  "image": "|}{=site.url('images/work-bakkie-paper.jpg').absolute}{|",
+  "description": "Steed Growth Finance provides tender funding, invoice discounting and purchase order funding to South African businesses from Centurion, Gauteng.",
+  "telephone": "+27129419544",
+  "email": "apply@steed.co.za",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "1 Example Street",
-    "addressLocality": "Suburb",
-    "addressRegion": "VIC",
-    "postalCode": "3000",
-    "addressCountry": "AU"
+    "streetAddress": "75 Durham Road",
+    "addressLocality": "Centurion",
+    "addressRegion": "Gauteng",
+    "postalCode": "0157",
+    "addressCountry": "ZA"
   },
-  "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "17:00" }
-  ],
-  "sameAs": [],
+  "sameAs": ["https://www.facebook.com/SteedGrowthFinance"],
   "potentialAction": {
-    "@type": "ReserveAction",
-    "name": "Book",
-    "target": "|}{=site.url('contact').absolute}{|"
+    "@type": "ApplyAction",
+    "name": "Apply for funding",
+    "target": "|}{=site.url('apply').absolute}{|"
   }
 }|}
 </script>

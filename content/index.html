@@ -1,15 +1,128 @@
 ---
-title: "Home"
-description: "BUILDER: one-sentence description of the business for search engines."
-image: logo.png
+title: "Steed Growth Finance"
+description: "Tender funding, invoice discounting and purchase order funding for South African businesses, from Steed Growth Finance in Centurion, Gauteng."
+image: work-bakkie-paper.jpg
 layout: default
+aliases: ["/_next/image"]
 ---
-<!-- BUILDER: hero, then the sections that mirror the original home page. -->
+{@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
+{@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
 <section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="label">Business funding, Centurion</p>
+      <h1>Your growth partners in tender, invoice and purchase order funding.</h1>
+      <p class="lead">Steed Growth Finance offers fast and flexible financing solutions to help you seize opportunities without delay. Come to us for a great experience where we help you build your business.</p>
+      <p class="actions"><a class="btn btn-primary" href="{=site.url('apply')}">Apply Now</a><a class="btn btn-outline" href="{=site.url('services')}">View funding options</a></p>
+      <ul class="facts">
+        <li><strong>R100 000</strong><span>minimum application</span></li>
+        <li><strong>1 to 6</strong><span>months, in the funding calculator</span></li>
+        <li><strong>48 hours</strong><span>to deliver funds once GPay has been activated</span></li>
+      </ul>
+    </div>
+    <figure class="hero-media">
+      <img src="{=site.url('images/work-bakkie-paper-1600.webp')}" srcset="{=site.url('images/work-bakkie-paper-480.webp')} 480w, {=site.url('images/work-bakkie-paper-800.webp')} 800w, {=site.url('images/work-bakkie-paper-1200.webp')} 1200w, {=site.url('images/work-bakkie-paper-1600.webp')} 1600w" sizes="100vw" alt="A bakkie loaded with bulk toilet paper, a delivery funded through Steed Growth Finance" width="1600" height="1200" fetchpriority="high">
+      <figcaption>Bakkie loaded with bulk toilet paper: one of the deliveries our clients have funded.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
   <div class="container">
-    <p class="eyebrow">Welcome</p>
-    <h1>Steed Growth Finance</h1>
-    <p class="lead">Replace this with the business's own words.</p>
-    <p class="hero-actions"><a class="btn btn-primary" href="{=site.url('contact')}">Contact us</a></p>
+    <p class="label">Funding process</p>
+    {#include partials/process /}
+  </div>
+</section>
+
+<section class="section section-rule">
+  <div class="container">
+    <div class="section-head">
+      <div><p class="label">Our Offerings</p><h2>We offer the following</h2></div>
+      <p>Three ways to fund an order, a tender or an invoice. Each one is explained on its own page, and you apply for any of them through the same form.</p>
+    </div>
+    <ul class="offer-list">
+      <li>
+        <h3><a href="{=site.url('services/tender-funding')}">Tender Funding</a></h3>
+        <p>We provide the financial support you need to complete your government procurement tender.</p>
+        <a class="arrow" href="{=site.url('services/tender-funding')}">Tender funding info</a>
+      </li>
+      <li>
+        <h3><a href="{=site.url('services/invoice-discounting')}">Invoice Discounting</a></h3>
+        <p>Free up the cash tied up in your outstanding invoices and improve your cash flow with our invoice discounting services.</p>
+        <a class="arrow" href="{=site.url('services/invoice-discounting')}">Invoice discounting info</a>
+      </li>
+      <li>
+        <h3><a href="{=site.url('services/purchase-order-funding')}">Purchase Order Funding</a></h3>
+        <p>Fulfil large orders and expand your business with our purchase order financing options. Get the capital you need to grow your business.</p>
+        <a class="arrow" href="{=site.url('services/purchase-order-funding')}">Purchase order info</a>
+      </li>
+    </ul>
+    <p class="muted" style="margin-top: 1.25rem;">Looking for tenders made publicly available by the government? <a href="https://admin.etenders.gov.za/Home/opportunities?id=1" rel="noopener">Browse opportunities on the eTenders portal</a>.</p>
+  </div>
+</section>
+
+<section class="section section-rule">
+  <div class="container">
+    <div class="section-head">
+      <div><p class="label">Why Choose Us</p><h2>Fast, flexible and built around your business</h2></div>
+      <p>We understand the unique needs of growing businesses and provide tailored support. We work closely with you to understand your goals and meet your specific needs, so the partnership is built on trust and results.</p>
+    </div>
+    <ul class="reasons">
+      <li><h3>Fast and flexible</h3><p>Tailored financing solutions, delivering funds within 48 hours once GPay has been activated.</p></li>
+      <li><h3>Customer centric</h3><p>We work with you to understand your goals and to meet your specific needs.</p></li>
+      <li><h3>Specialised expertise</h3><p>We understand the unique needs of growing businesses.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section-rule">
+  <div class="container">
+    <p class="label">What people say about us</p>
+    <figure class="quote">
+      <blockquote>Steed Funding is quicker and convenient. Their requirements are firm and straightforward. Percentage rate is best in market so far. My funding partner now and future. Thank you so much.</blockquote>
+      <figcaption><strong>Magina</strong>, Purchase Order Funding client</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section-rule">
+  <div class="container">
+    <div class="section-head">
+      <div><p class="label">Our Recent Work</p><h2>Orders our clients have delivered</h2></div>
+      <p>Stock, equipment and bulk goods bought with Steed funding and delivered to the client.</p>
+    </div>
+    <div class="work-grid">
+      <figure><img src="{=site.url('images/work-transformer-offload-1600.webp')}" srcset="{=site.url('images/work-transformer-offload-480.webp')} 480w, {=site.url('images/work-transformer-offload-800.webp')} 800w, {=site.url('images/work-transformer-offload-1200.webp')} 1200w, {=site.url('images/work-transformer-offload-1600.webp')} 1600w" sizes="auto, (min-width: 60rem) 50vw, 100vw" alt="A transformer being offloaded from a truck by crane" width="1600" height="1200" loading="lazy"><figcaption>Transformer being offloaded</figcaption></figure>
+      <figure><img src="{=site.url('images/work-truck-supplier-goods-1600.webp')}" srcset="{=site.url('images/work-truck-supplier-goods-480.webp')} 480w, {=site.url('images/work-truck-supplier-goods-800.webp')} 800w, {=site.url('images/work-truck-supplier-goods-1200.webp')} 1200w, {=site.url('images/work-truck-supplier-goods-1600.webp')} 1600w" sizes="auto, (min-width: 60rem) 50vw, 100vw" alt="A truck loaded with supplier goods outside a warehouse" width="1600" height="1200" loading="lazy"><figcaption>Truck loaded with supplier goods</figcaption></figure>
+      <figure><img src="{=site.url('images/work-boxes-truck-1600.webp')}" srcset="{=site.url('images/work-boxes-truck-480.webp')} 480w, {=site.url('images/work-boxes-truck-800.webp')} 800w, {=site.url('images/work-boxes-truck-1200.webp')} 1200w, {=site.url('images/work-boxes-truck-1600.webp')} 1600w" sizes="auto, (min-width: 60rem) 50vw, 100vw" alt="Boxes stacked and loaded on the back of a truck" width="1600" height="1600" loading="lazy"><figcaption>Boxes loaded on a truck</figcaption></figure>
+      <figure><img src="{=site.url('images/work-crane-transformer-1600.webp')}" srcset="{=site.url('images/work-crane-transformer-480.webp')} 480w, {=site.url('images/work-crane-transformer-800.webp')} 800w, {=site.url('images/work-crane-transformer-1200.webp')} 1200w, {=site.url('images/work-crane-transformer-1600.webp')} 1600w" sizes="auto, (min-width: 60rem) 50vw, 100vw" alt="A crane lifting a transformer box onto a truck" width="1600" height="900" loading="lazy"><figcaption>Crane lifting a transformer box</figcaption></figure>
+      <figure><img src="{=site.url('images/work-paper-warehouse-1600.webp')}" srcset="{=site.url('images/work-paper-warehouse-480.webp')} 480w, {=site.url('images/work-paper-warehouse-800.webp')} 800w, {=site.url('images/work-paper-warehouse-1200.webp')} 1200w, {=site.url('images/work-paper-warehouse-1600.webp')} 1600w" sizes="auto, (min-width: 60rem) 50vw, 100vw" alt="An employee checking bulk toilet paper delivered to a warehouse" width="1600" height="1200" loading="lazy"><figcaption>Bulk toilet paper delivered and checked</figcaption></figure>
+      <figure><img src="{=site.url('images/work-bakkie-paper-loaded-1600.webp')}" srcset="{=site.url('images/work-bakkie-paper-loaded-480.webp')} 480w, {=site.url('images/work-bakkie-paper-loaded-800.webp')} 800w, {=site.url('images/work-bakkie-paper-loaded-1200.webp')} 1200w, {=site.url('images/work-bakkie-paper-loaded-1600.webp')} 1600w" sizes="auto, (min-width: 60rem) 50vw, 100vw" alt="A bakkie fully loaded with toilet paper, parked outside a warehouse" width="1600" height="1200" loading="lazy"><figcaption>Bakkie fully loaded with toilet paper</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section-rule">
+  <div class="container">
+    <div class="section-head">
+      <div><p class="label">Professional People</p><h2>Meet the team</h2></div>
+      <p>The people who take your call, assess your application and see the funding through.</p>
+    </div>
+    <div class="team-grid">
+      <figure><img src="{=site.url('images/team-paul-merwe-800.webp')}" srcset="{=site.url('images/team-paul-merwe-480.webp')} 480w, {=site.url('images/team-paul-merwe-800.webp')} 800w" sizes="auto, (min-width: 60rem) 50vw, 100vw" alt="Portrait of Paul Merwe, Managing Director" width="900" height="900" loading="lazy"><figcaption><strong>Paul Merwe</strong>Managing Director</figcaption></figure>
+      <figure><img src="{=site.url('images/team-sune-van-rooyen-800.webp')}" srcset="{=site.url('images/team-sune-van-rooyen-480.webp')} 480w, {=site.url('images/team-sune-van-rooyen-800.webp')} 800w" sizes="auto, (min-width: 60rem) 50vw, 100vw" alt="Portrait of Suné Van Rooyen, Client Service Specialist" width="900" height="900" loading="lazy"><figcaption><strong>Suné Van Rooyen</strong>Client Service Specialist</figcaption></figure>
+      <figure><img src="{=site.url('images/team-chloe-carzis-800.webp')}" srcset="{=site.url('images/team-chloe-carzis-480.webp')} 480w, {=site.url('images/team-chloe-carzis-800.webp')} 800w" sizes="auto, (min-width: 60rem) 50vw, 100vw" alt="Portrait of Chloë Carzis, Account Manager" width="900" height="900" loading="lazy"><figcaption><strong>Chloë Carzis</strong>Account Manager</figcaption></figure>
+      <figure><img src="{=site.url('images/team-takalani-ndou-800.webp')}" srcset="{=site.url('images/team-takalani-ndou-480.webp')} 480w, {=site.url('images/team-takalani-ndou-800.webp')} 800w" sizes="auto, (min-width: 60rem) 50vw, 100vw" alt="Portrait of Takalani Ndou, Business Finance Consultant" width="900" height="900" loading="lazy"><figcaption><strong>Takalani Ndou</strong>Business Finance Consultant</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="container">
+    <div>
+      <h2>Get your free business consultation</h2>
+      <p class="muted" style="margin: 0.25rem 0 0;">75 Durham Road, Centurion, Gauteng, 0157</p>
+    </div>
+    <p class="contacts"><a class="big" href="tel:+27870569961">087 056 9961</a><a href="mailto:apply@steed.co.za">apply@steed.co.za</a></p>
   </div>
 </section>

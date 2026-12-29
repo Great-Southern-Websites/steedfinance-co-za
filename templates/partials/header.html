@@ -1,21 +1,21 @@
+{@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
 {@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
 <header class="site-header">
   <div class="container bar">
     <a class="brand" href="{=site.url}">
-      <!-- BUILDER: replace with the logo, or leave a wordmark if there is none.
-           Two images, one per theme, and main.css swaps them:
-             <img class="logo-light" src="{=site.url('images/logo.png')}" alt="Steed Growth Finance">
-             <img class="logo-dark" src="{=site.url('images/logo-dark.png')}" alt="Steed Growth Finance">
-           Both carry the name: only one is ever visible, and a hidden image is not
-           announced, so the link has exactly one name in either theme. -->
-      <span class="brand-name">Steed Growth Finance</span>
+      <img class="logo-light" src="{=site.url('images/logo.svg')}" alt="Steed Growth Finance" width="172" height="56">
+      <img class="logo-dark" src="{=site.url('images/logo-dark.svg')}" alt="Steed Growth Finance" width="172" height="56">
     </a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle menu">
     <label for="nav-toggle" class="nav-toggle"><span></span></label>
     <nav class="site-nav" aria-label="Main navigation">
       <ul>
-        <!-- BUILDER: one <li> per page, mirroring the original site's navigation -->
-        <li><a href="{=site.url}">Home</a></li>
+        <li><a href="{=site.url}"{#if page.url.path == site.url.path} aria-current="page"{/if}>Home</a></li>
+        <li><a href="{=site.url('services')}"{#if page.url.contains('/services')} aria-current="page"{/if}>Our Services</a></li>
+        <li><a href="{=site.url('about-us')}"{#if page.url.contains('/about-us')} aria-current="page"{/if}>About Us</a></li>
+        <li><a href="{=site.url('contact-us')}"{#if page.url.contains('/contact-us')} aria-current="page"{/if}>Contact Us</a></li>
+        <li><a href="{=site.url('repayment')}"{#if page.url.contains('/repayment')} aria-current="page"{/if}>Funding Calculator</a></li>
+        <li><a class="nav-cta" href="{=site.url('apply')}"{#if page.url.contains('/apply')} aria-current="page"{/if}>Apply Now</a></li>
       </ul>
     </nav>
   </div>

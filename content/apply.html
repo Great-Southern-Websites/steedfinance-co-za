@@ -1,0 +1,58 @@
+---
+title: "Apply for Funding"
+description: "Apply to Steed Growth Finance for tender funding, purchase order funding or invoice discounting: contact details, funding details and how to send them."
+layout: default
+---
+{@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
+{@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
+<section class="page-banner">
+  <div class="container">
+    <p class="label">Apply Now</p>
+    <h1>Apply for funding</h1>
+    <p class="lead">The application has two short sections. Fill in all fields marked with an asterisk (<span class="req">*</span>), then send it to us by email. We will be in contact soon.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two-col">
+    <div>
+      <h2>Section A: Contact Info</h2>
+      <dl class="ledger">
+        <div><dt>Heard about us <span class="req">*</span></dt><dd>Referral, Google or web search, Google Ads, Facebook, Instagram, X (formerly Twitter), LinkedIn, or other. If other, tell us where.</dd></div>
+        <div><dt>First name <span class="req">*</span></dt><dd>As it appears on your ID.</dd></div>
+        <div><dt>Last name <span class="req">*</span></dt><dd></dd></div>
+        <div><dt>Email <span class="req">*</span></dt><dd>Where we send the consultation details and contract.</dd></div>
+        <div><dt>Phone <span class="req">*</span></dt><dd>Tell us if this is also your WhatsApp number; if not, add your WhatsApp number too.</dd></div>
+        <div><dt>Company legal name <span class="req">*</span></dt><dd>The registered name of the business applying.</dd></div>
+      </dl>
+
+      <h2 style="margin-top: 2.5rem;">Section B: Funding Info</h2>
+      <dl class="ledger">
+        <div><dt>Funding type <span class="req">*</span></dt><dd><a href="{=site.url('services/tender-funding')}">Tender Funding</a>, <a href="{=site.url('services/purchase-order-funding')}">Purchase Order Funding</a> or <a href="{=site.url('services/invoice-discounting')}">Invoice Discounting</a>.</dd></div>
+        <div><dt>Funding amount <span class="req">*</span></dt><dd>Minimum R100 000.</dd></div>
+        <div><dt>Value <span class="req">*</span></dt><dd>The value of the tender, purchase order or invoice. It must be more than the funding amount.</dd></div>
+        <div><dt>Your client <span class="req">*</span></dt><dd>Who is the order, tender or invoice for?</dd></div>
+        <div><dt>Supplied before</dt><dd>Have you supplied this client before?</dd></div>
+        <div><dt>Startup</dt><dd>Is this a startup?</dd></div>
+        <div><dt>Deal type <span class="req">*</span></dt><dd>Once-off or recurring.</dd></div>
+        <div><dt>Description <span class="req">*</span></dt><dd>Describe in your own words what you are delivering to your client and why you need the loan.</dd></div>
+        <div><dt>Marketing consent</dt><dd>I acknowledge that Steed Growth Finance may use my information for assessment and marketing purposes, and I can opt out at any time.</dd></div>
+      </dl>
+    </div>
+    <aside class="aside">
+      <h3>Send your application</h3>
+      <p>The button opens an email to <a href="mailto:apply@steed.co.za">apply@steed.co.za</a> with every field above already listed. Complete each line and send it.</p>
+      <p class="actions" style="margin-top: 1rem;"><a class="btn btn-primary" href="mailto:apply@steed.co.za?subject=Funding%20application&amp;body=Section%20A%20-%20Contact%20Info%0A%0AHow%20did%20you%20hear%20about%20us%3F%20%28Referral%20/%20Google%20/%20Google%20Ads%20/%20Facebook%20/%20Instagram%20/%20X%20/%20LinkedIn%20/%20Other%29%3A%0AFirst%20name%3A%0ALast%20name%3A%0AEmail%3A%0APhone%3A%0AWhatsApp%20no.%20%28if%20different%20from%20phone%29%3A%0ACompany%20legal%20name%3A%0A%0ASection%20B%20-%20Funding%20Info%0A%0AFunding%20type%20required%20%28Tender%20Funding%20/%20Purchase%20Order%20Funding%20/%20Invoice%20Discounting%29%3A%0AFunding%20amount%20%28minimum%20R100%20000%29%3A%0AValue%20of%20the%20tender%2C%20purchase%20order%20or%20invoice%3A%0AWho%20is%20your%20client%3F%0AHave%20you%20supplied%20this%20client%20before%3F%20%28yes%20/%20no%29%3A%0AIs%20this%20a%20startup%3F%20%28yes%20/%20no%29%3A%0AIs%20this%20a%20once-off%20or%20recurring%20deal%3F%0ADescribe%20in%20your%20own%20words%20what%20you%20are%20delivering%20to%20your%20client%20and%20why%20you%20need%20the%20loan%3A%0A%0A%0AMarketing%20consent%20%28yes%20/%20no%29%3A%20I%20acknowledge%20that%20Steed%20Growth%20Finance%20may%20use%20my%20information%20for%20assessment%20and%20marketing%20purposes%2C%20and%20I%20can%20opt%20out%20at%20any%20time.%0A">Apply by email</a></p>
+      <p>Prefer to talk first? Call <a href="tel:+27870569961">087 056 9961</a> for a free business consultation, or message us on <a href="https://wa.me/27615033573" rel="noopener">WhatsApp</a>.</p>
+      <p>Before you send, you can get a rough figure from the <a href="{=site.url('repayment')}">funding calculator</a>.</p>
+      <p class="muted" style="font-size: 0.9rem; margin-bottom: 0;">By submitting an application you agree that Steed Growth Finance may use your information to assess it.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section section-rule">
+  <div class="container">
+    <p class="label">What happens next</p>
+    {#include partials/process /}
+  </div>
+</section>
