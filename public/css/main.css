@@ -272,7 +272,7 @@ p { margin: 0 0 1rem; }
 .facts span { display: block; font-size: 0.9rem; color: var(--fg-muted); margin-top: 0.25rem; }
 .process { list-style: none; margin: 0; padding: 0; display: grid; border-top: 3px solid var(--fg); }
 .process li { padding: 1.5rem 0 1.75rem; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 1.25rem; align-items: start; }
-.process .num { grid-row: span 2; font-family: var(--font-display); font-weight: 800; font-size: clamp(3.5rem, 8vw, 5.5rem); line-height: 0.85; letter-spacing: -0.04em; color: var(--primary); }
+.process .num { grid-row: span 2; font-family: var(--font-display); font-weight: 800; font-size: clamp(3.5rem, 8vw, 5.5rem); line-height: 0.85; letter-spacing: -0.04em; color: var(--primary-deep); } /* deepened orange: the step numerals read against the white and off-white panels, as the labels do */
 .process h2, .process h3 { margin: 0.2rem 0 0; font-size: 1.35rem; }
 .process p { margin: 0; color: var(--fg-muted); }
 @media (min-width: 720px) {
