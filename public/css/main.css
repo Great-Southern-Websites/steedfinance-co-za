@@ -175,7 +175,7 @@ a:hover { color: var(--fg); }
 h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 800; line-height: 1.1; margin: 0 0 0.6rem; letter-spacing: -0.02em; color: var(--fg); }
 h1 { font-size: clamp(2.5rem, 5.5vw, 3.6rem); }
 h2 { font-size: clamp(1.75rem, 3.4vw, 2.4rem); }
-h3 { font-size: 1.25rem; letter-spacing: -0.01em; }
+h3, .process h2, .offer-list h2, .aside h2 { font-size: 1.25rem; letter-spacing: -0.01em; }
 p { margin: 0 0 1rem; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 .container { max-width: var(--container); margin-inline: auto; padding-inline: 1.25rem; }
@@ -273,7 +273,7 @@ p { margin: 0 0 1rem; }
 .process { list-style: none; margin: 0; padding: 0; display: grid; border-top: 3px solid var(--fg); }
 .process li { padding: 1.5rem 0 1.75rem; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 1.25rem; align-items: start; }
 .process .num { grid-row: span 2; font-family: var(--font-display); font-weight: 800; font-size: clamp(3.5rem, 8vw, 5.5rem); line-height: 0.85; letter-spacing: -0.04em; color: var(--primary); }
-.process h3 { margin: 0.2rem 0 0; font-size: 1.35rem; }
+.process h2, .process h3 { margin: 0.2rem 0 0; font-size: 1.35rem; }
 .process p { margin: 0; color: var(--fg-muted); }
 @media (min-width: 720px) {
   .process { grid-template-columns: repeat(3, 1fr); }
@@ -286,9 +286,9 @@ p { margin: 0 0 1rem; }
 /* ---- offerings as ruled rows ---------------------------------------------- */
 .offer-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .offer-list li { border-bottom: 1px solid var(--line); padding: 1.5rem 0; display: grid; gap: 0.5rem 2rem; }
-.offer-list h3 { margin: 0; font-size: 1.4rem; }
-.offer-list h3 a { color: inherit; text-decoration: none; }
-.offer-list h3 a:hover { color: var(--primary-deep); text-decoration: underline; }
+.offer-list h2, .offer-list h3 { margin: 0; font-size: 1.4rem; }
+.offer-list h2 a, .offer-list h3 a { color: inherit; text-decoration: none; }
+.offer-list h2 a:hover, .offer-list h3 a:hover { color: var(--primary-deep); text-decoration: underline; }
 .offer-list p { margin: 0; color: var(--fg-muted); }
 .offer-list .arrow { justify-self: start; }
 @media (min-width: 900px) {
@@ -371,7 +371,7 @@ p { margin: 0 0 1rem; }
 .two-col { display: grid; gap: 2.5rem; }
 @media (min-width: 900px) { .two-col { grid-template-columns: 1fr 1fr; align-items: start; } .two-col > .aside { position: sticky; top: 5.5rem; } }
 .aside { background: var(--bg-alt); padding: 1.5rem; border: 1px solid var(--line); }
-.aside h3 { margin-top: 0; }
+.aside h2, .aside h3 { margin-top: 0; }
 .aside p:last-child, .aside ul:last-child { margin-bottom: 0; }
 
 /* ---- definition ledger (contact details, application sections) ------------- */
