@@ -211,8 +211,11 @@ p { margin: 0 0 1rem; }
 /* ---- header + nav (mobile first, no JS needed) --------------------------- */
 .site-header { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.5rem; position: relative; }
-.brand { display: flex; align-items: center; text-decoration: none; color: var(--fg); }
-.brand img { height: 2.75rem; width: auto; }
+.brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--fg); }
+/* The horse is the mark; the name is set beside it in the site face. */
+.brand-mark { height: 2.3rem; width: auto; flex: none; }
+.brand-name { display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; line-height: 1; letter-spacing: -0.02em; }
+.brand-sub { display: block; font-weight: 500; font-size: 0.68rem; line-height: 1; letter-spacing: 0.08em; color: var(--fg-muted); margin-top: 0.3rem; }
 /* Two logos, one per theme, swapped by CSS so the theme toggle is honoured. */
 .logo-dark { display: none; }
 @media (prefers-color-scheme: dark) {
@@ -402,8 +405,9 @@ p { margin: 0 0 1rem; }
 .site-footer a:hover { color: var(--on-accent-label); }
 .footer-grid { display: grid; gap: 2.5rem; padding-block: 3.5rem 2.5rem; }
 @media (min-width: 720px) { .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; } }
-.footer-brand { margin-bottom: 1rem; }
-.footer-brand img { height: 2.75rem; width: auto; }
+.footer-brand { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 1rem; }
+.footer-brand .brand-mark { height: 2.3rem; width: auto; }
+.footer-brand .brand-sub { color: inherit; opacity: 0.8; }
 .site-footer h2 { font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--on-accent-label); margin-bottom: 0.75rem; }
 .site-footer p { margin: 0 0 0.5rem; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
